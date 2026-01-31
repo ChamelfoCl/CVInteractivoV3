@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Francisco Javier Moraga Cabezas | CV Interactivo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-theme="light" class="bg-body">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+      <div class="container">
+        <a class="navbar-brand fw-semibold d-flex align-items-center gap-2" href="#top">
+          <img src="assets/Perfil.jpg" Avatar" width="34" height="34" class="rounded-circle border">
+          <span>Francisco Moraga</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCV"
+          aria-controls="navCV" aria-expanded="false" aria-label="Abrir navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navCV">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#perfil">Perfil</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+            <li class="nav-item"><a class="nav-link" href="#formacion">Formación</a></li>
+            <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            <li class="nav-item ms-lg-3">
+              <button id="btnTheme" class="btn btn-outline-primary btn-sm d-flex align-items-center gap-2" type="button"
+                aria-label="Cambiar tema">
+                <i class="bi bi-moon-stars"></i><span class="d-none d-sm-inline">Tema</span>
+              </button>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-primary btn-sm d-flex align-items-center gap-2"
+                href="assets/CV_Francisco_Moraga_2025.pdf" target="_blank" rel="noreferrer">
+                <i class="bi bi-download"></i><span class="d-none d-sm-inline">PDF</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div id="top" class="bg-hero border-bottom">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-8">
+          <p class="text-uppercase text-muted small mb-2">Contador Público y Auditor • Certificado IFRS (ICAEW)</p>
+          <h1 class="display-5 fw-bold mb-3">Francisco Javier Moraga Cabezas</h1>
+          <p class="lead mb-4">Experiencia liderando contabilidad, finanzas y control de gestión. Especialista en IFRS,
+            cierres contables, consolidación y liderazgo de equipos.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge rounded-pill text-bg-primary"><i class="bi bi-geo-alt me-1"></i>Temuco, Chile</span>
+            <a class="badge rounded-pill text-bg-light text-decoration-none border"
+              href="mailto:francisco.moraga@pm.me"><i class="bi bi-envelope me-1"></i>francisco.moraga@pm.me</a>
+            <a class="badge rounded-pill text-bg-light text-decoration-none border" href="tel:+56956872559"><i
+                class="bi bi-telephone me-1"></i>+56 9 5687 2559</a>
+            <a class="badge rounded-pill text-bg-light text-decoration-none border" href="#" id="lnkLinkedIn"><i
+                class="bi bi-linkedin me-1"></i>LinkedIn</a>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h2 class="h5 fw-semibold mb-3">Acciones</h2>
+              <div class="d-grid gap-2">
+                <button id="btnCopyEmail" class="btn btn-outline-secondary btn-sm" type="button"><i
+                    class="bi bi-clipboard me-1"></i>Copiar email</button>
+                <button id="btnHighlight" class="btn btn-outline-secondary btn-sm" type="button"><i
+                    class="bi bi-highlighter me-1"></i>Resaltar secciones</button>
+              </div>
+              <p class="text-muted small mt-3 mb-0">*Formulario demostrativo (sin backend).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" class="container py-5">
+    <section id="perfil" class="section reveal">
+      <h2 class="h3 fw-bold mb-1">Perfil</h2>
+      <p class="text-muted">Resumen profesional</p>
+      <div class="row g-4">
+        <div class="col-12 col-lg-7">
+          <article class="card shadow-sm h-100">
+            <div class="card-body">
+              <p class="mb-0">Contador Público y Auditor con certificación IFRS (ICAEW). Experiencia en implementación
+                IFRS/NIIF, consolidación multi-sociedades, cierres contables y reportería ejecutiva. Dominio de SAP
+                FI-CO y Power BI.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-lg-5">
+          <aside class="card shadow-sm h-100">
+            <div class="card-body">
+              <h3 class="h6 text-uppercase text-muted">Áreas de expertise</h3>
+              <div class="d-flex flex-wrap gap-2 mt-2" id="chipsExpertise">
+                <button class="chip" data-skill="ifrs" type="button">IFRS / NIIF</button>
+                <button class="chip" data-skill="consolidacion" type="button">Consolidación</button>
+                <button class="chip" data-skill="sap" type="button">SAP FI-CO</button>
+                <button class="chip" data-skill="bi" type="button">Power BI</button>
+                <button class="chip" data-skill="gestion" type="button">Control de gestión</button>
+              </div>
+              <p class="text-muted small mt-3 mb-0">Tip: toca una etiqueta para filtrar habilidades.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section reveal mt-5">
+      <h2 class="h3 fw-bold mb-1">Experiencia</h2>
+      <p class="text-muted">Roles destacados.</p>
+      <div class="timeline">
+        <div class="timeline-item card shadow-sm">
+          <div class="card-body">
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+              <div>
+                <h3 class="h5 mb-1">Consultor Independiente</h3>
+                <p class="mb-0 text-muted">Temuco</p>
+              </div>
+              <span class="badge text-bg-secondary">Jun 2024 – Presente</span>
+            </div>
+            <ul class="mt-3 mb-0">
+              <li>Asesoría IFRS, reportería ejecutiva y KPIs.</li>
+              <li>Optimización de procesos y controles internos.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item card shadow-sm">
+          <div class="card-body">
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+              <div>
+                <h3 class="h5 mb-1">Gerente de Finanzas</h3>
+                <p class="mb-0 text-muted">SG 2000 S.A. • Temuco</p>
+              </div>
+              <span class="badge text-bg-secondary">Mar 2022 – May 2024</span>
+            </div>
+            <ul class="mt-3 mb-0">
+              <li>Transición a IFRS en 8 meses.</li>
+              <li>Control de gestión y gestión de caja.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion" class="section reveal mt-5">
+      <h2 class="h3 fw-bold mb-1">Formación</h2>
+      <div class="row g-4">
+        <div class="col-12 col-lg-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h3 class="h5 mb-3">Educación</h3>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-3">
+                  <div class="fw-semibold">Contador Público y Auditor</div>
+                  <div class="text-muted">Universidad de Magallanes (1995)</div>
+                </li>
+                <li>
+                  <div class="fw-semibold">Diplomado NIIF/IFRS</div>
+                  <div class="text-muted">Universidad de Santiago de Chile (2008)</div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h3 class="h5 mb-3">Certificaciones</h3>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-3">
+                  <div class="fw-semibold">Certificado IFRS (ICAEW)</div>
+                  <div class="text-muted">2018</div>
+                </li>
+                <li>
+                  <div class="fw-semibold">Curso IA Generativa</div>
+                  <div class="text-muted">2025</div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section reveal mt-5">
+      <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 mb-3">
+        <div>
+          <h2 class="h3 fw-bold mb-1">Habilidades</h2>
+          <p class="text-muted mb-0">Filtra por área.</p>
+        </div>
+        <div class="d-flex gap-2 flex-wrap">
+          <button class="btn btn-sm btn-outline-secondary" id="btnClearFilter" type="button"><i
+              class="bi bi-x-circle me-1"></i>Quitar filtro</button>
+          <div class="input-group input-group-sm" style="max-width: 260px;">
+            <span class="input-group-text"><i class="bi bi-search"></i></span>
+            <input id="txtSkillSearch" type="search" class="form-control" placeholder="Buscar habilidad..." />
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4" id="skillsGrid">
+        <div class="col-12 col-md-6 col-lg-4 skill-card" data-skill="ifrs">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h3 class="h6 text-uppercase text-muted mb-1">IFRS / NIIF</h3>
+              <div class="fw-semibold">Experto (ICAEW)</div>
+              <div class="progress mt-3" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width:95%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 skill-card" data-skill="consolidacion">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h3 class="h6 text-uppercase text-muted mb-1">Consolidación</h3>
+              <div class="fw-semibold">Avanzado</div>
+              <div class="progress mt-3" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width:90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 skill-card" data-skill="sap">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h3 class="h6 text-uppercase text-muted mb-1">SAP FI-CO</h3>
+              <div class="fw-semibold">Avanzado</div>
+              <div class="progress mt-3" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width:85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 skill-card" data-skill="bi">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h3 class="h6 text-uppercase text-muted mb-1">Power BI</h3>
+              <div class="fw-semibold">Avanzado</div>
+              <div class="progress mt-3" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width:80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 skill-card" data-skill="gestion">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h3 class="h6 text-uppercase text-muted mb-1">Control de gestión</h3>
+              <div class="fw-semibold">KPIs</div>
+              <div class="progress mt-3" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width:85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="alert alert-info mt-4 d-none" id="skillsEmpty" role="alert">No se encontraron habilidades con ese
+        filtro/búsqueda.</div>
+    </section>
+
+    <section id="contacto" class="section reveal mt-5">
+      <h2 class="h3 fw-bold mb-1">Contacto</h2>
+      <p class="text-muted">Formulario con validación en tiempo real.</p>
+      <div class="row g-4">
+        <div class="col-12 col-lg-6">
+          <form id="contactForm" class="card shadow-sm needs-validation" novalidate>
+            <div class="card-body">
+              <div class="mb-3">
+                <label class="form-label" for="name">Nombre</label>
+                <input class="form-control" id="name" name="name" type="text" required minlength="2" />
+                <div class="invalid-feedback">Ingresa tu nombre (mínimo 2 caracteres).</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="email">Email</label>
+                <input class="form-control" id="email" name="email" type="email" required />
+                <div class="invalid-feedback">Ingresa un email válido.</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="message">Mensaje</label>
+                <textarea class="form-control" id="message" name="message" rows="4" required minlength="10"></textarea>
+                <div class="invalid-feedback">Escribe un mensaje (mínimo 10 caracteres).</div>
+              </div>
+              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                <button class="btn btn-primary" type="submit"><i class="bi bi-send me-1"></i>Enviar</button>
+                <small class="text-muted">*Demo (sin backend).</small>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h3 class="h5 mb-3">Datos</h3>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Temuco, Chile</li>
+                <li class="mb-2"><i class="bi bi-envelope me-2"></i><a
+                    href="mailto:francisco.moraga@pm.me">francisco.moraga@pm.me</a></li>
+                <li class="mb-2"><i class="bi bi-telephone me-2"></i><a href="tel:+56956872559">+56 9 5687 2559</a></li>
+                <li class="mb-2"><i class="bi bi-linkedin me-2"></i><a href="#" id="lnkLinkedIn2">LinkedIn</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-top py-4">
+    <div class="container d-flex flex-wrap justify-content-between gap-2 align-items-center">
+      <small class="text-muted">© <span id="year"></span> Francisco Javier Moraga Cabezas</small>
+      <a class="text-decoration-none" href="#top">Volver arriba</a>
+    </div>
+  </footer>
+
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080">
+    <div id="appToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive"
+      aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">¡Listo!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+          aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
