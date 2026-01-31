@@ -20,4 +20,4 @@ CV web responsivo con **HTML + CSS + Bootstrap + JavaScript + jQuery**.
 3. Settings → Pages → Deploy from branch → main /(root)
 
 ## Link en vivo
-- (pegar URL de GitHub Pages)
+- [GitHub Pages](https://chamelfocl.github.io/CVInteractivoV3/)
